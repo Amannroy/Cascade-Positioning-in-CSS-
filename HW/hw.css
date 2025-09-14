@@ -1,0 +1,23 @@
+#container{
+    height: 200px;
+    width: 300px;
+     background: linear-gradient(
+    to bottom,
+    red 25%,       /* Top red stripe */
+    #002868 25%,   /* Start of blue */
+    #002868 75%,   /* Blue stripe (50%) */
+    red 75%        /* Bottom red stripe */
+  );
+    position: relative;
+    margin: 50px auto;
+}
+
+#circle{
+    height: 100px;
+    width: 100px;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    left: 100px;
+    bottom: 50px;
+}
